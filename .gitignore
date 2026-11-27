@@ -1,0 +1,4 @@
+.bbbuilder/
+*.zip
+*.sublime-workspace
+*.sublime-project
